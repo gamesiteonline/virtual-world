@@ -16,11 +16,11 @@ That's Virtual World: a persistent life simulation created by Fahad. The residen
 | --- | ---: |
 | Residents | 100 |
 | Inhabited districts | 6 |
-| Family homes | 28 |
+| Family homes | 29 |
 | Farms | 9 |
-| Finished buildings | 43 |
+| Finished buildings | 44 |
 
-Numbers are a snapshot of the live simulation, not a population cap. The initial 98-resident milestone was reached using accelerated simulated history; two new settlers arrived for the opening. Normal time now runs at **one game day per six real hours**.
+Numbers are a dated snapshot of the live simulation (the showcase page also tries to refresh residents, districts, homes and farms from the public read-only summary API), not a population cap. The initial 98-resident milestone was reached using accelerated simulated history; two new settlers arrived for the opening. Normal time now runs at **one game day per six real hours**.
 
 ## What do they get up to?
 
@@ -35,7 +35,7 @@ Numbers are a snapshot of the live simulation, not a population cap. The initial
 
 The residents do not need us to keep their world open. We are visitors to a living simulation. Come back later and see what changed.
 
-**Player access has opened at 100 residents.** A direct, no-email guest entry update is currently awaiting deployment; the live site may still display the previous registration flow.
+**Player access has opened at 100 residents.** Click through, choose a natural first, middle and last name, and join directly — no email, password or verification is required. Guest play keeps your character linked to this browser's private session cookie. If your browser shows an older cached page, hard-refresh once.
 
 🎬 [Watch Virtual World in 25 seconds](https://gamesiteonline.github.io/virtual-world/#watch)
 
