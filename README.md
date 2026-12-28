@@ -20,13 +20,14 @@ That's Virtual World: a persistent life simulation created by Fahad. The residen
 | Farms | 9 |
 | Finished buildings | 44 |
 
-Numbers are a dated snapshot of the live simulation (the showcase page also tries to refresh residents, districts, homes and farms from the public read-only summary API), not a population cap. The initial 98-resident milestone was reached using accelerated simulated history; two new settlers arrived for the opening. Normal time now runs at **one game day per six real hours**.
+Numbers are a dated snapshot of the live simulation (the showcase page also tries to refresh residents, districts, homes, farms and pet birds from the public read-only summary API), not a population cap. The initial 98-resident milestone was reached using accelerated simulated history; two new settlers arrived for the opening. Normal time now runs at **one game day per six real hours**.
 
 ## What do they get up to?
 
 - 🏡 Build homes as their community grows.
 - 🌾 Farm, eat, learn, rest and work.
 - 💛 Form relationships, raise families and follow daily routines.
+- 🐦 Keep household pet birds that flutter around their homes.
 - 🛠️ Develop districts and technology over time.
 - 🌙 Keep going even after you close the game.
 - 🪦 Remember those who die in the Memorial Garden.
